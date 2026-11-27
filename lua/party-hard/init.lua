@@ -8,16 +8,24 @@
 local M = {}
 
 M.config = {
-  -- Oscilloscope trace / phosphor colours, darkened so text stays readable.
+  -- Oscilloscope phosphor and trace colours, fully saturated.
   colors = {
-    '#0f5f1f', -- P1 green phosphor
-    '#3a6600', -- P31 lime-green phosphor
-    '#7a4a00', -- P3 amber phosphor
-    '#6b6100', -- CH1 yellow trace
-    '#00606b', -- CH2 cyan trace
-    '#6b0061', -- CH3 magenta trace
-    '#10308a', -- CH4 blue trace
-    '#7a1010', -- math / reference red trace
+    '#00b030', -- P1 green phosphor
+    '#5cc000', -- P31 lime phosphor
+    '#00b890', -- P2 blue-green phosphor
+    '#e08800', -- P3 amber phosphor
+    '#ff5000', -- P12 orange phosphor
+    '#0090ff', -- P11 blue phosphor
+    '#3010d8', -- P5 deep-blue phosphor
+    '#7000ff', -- P16 violet phosphor
+    '#c8b400', -- CH1 yellow trace
+    '#00b8d0', -- CH2 cyan trace
+    '#e000c0', -- CH3 magenta trace
+    '#0050ff', -- CH4 blue trace
+    '#ff1e80', -- pink trace
+    '#e8102c', -- math red trace
+    '#a800e8', -- reference purple trace
+    '#a0c800', -- FFT chartreuse trace
   },
   -- Highlight groups whose background is cleared while partying.
   transparent_groups = {
