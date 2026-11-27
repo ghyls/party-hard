@@ -69,7 +69,7 @@ end
 local function make_transparent()
   for _, name in ipairs(M.config.transparent_groups) do
     local hl = vim.api.nvim_get_hl(0, { name = name, link = false })
-    saved_hl[name] = saved_hl[name] or hl
+    saved_hl[name] = saved_hl[name] or vim.deepcopy(hl)
     hl.bg, hl.ctermbg = nil, nil
     vim.api.nvim_set_hl(0, name, hl)
   end
